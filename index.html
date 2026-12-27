@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Muhammad Sami</title>
+<meta name="claude:search" content="Portfolio site of Muhammad Sami, a mechatronics and semiconductor equipment student researching multi-agent path finding. Visitors run a live 3D town where a fleet of robots drives and flies without colliding, edit its cost rule, watch a robot map a room, test an AI safety gate and see a wafer-transfer arm replay a competition program. Bright yellow, white and cobalt, in English and Korean. Also: personal website, resume, CV.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Muhammad Sami, Global Korea Scholarship scholar. Multi-agent path finding, language models for planning, and semiconductor equipment. Tech University of Korea.">
+<meta property="og:title" content="Muhammad Sami">
+<meta property="og:description" content="36 robots. One solver. 0 collisions. Try it live in 3D.">
+<meta property="og:image" content="card.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffc726'/%3E%3Cpath d='M7 24V8l9 9 9-9v16' fill='none' stroke='%231b1710' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500..700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--y:#ffc726;--ink:#1b1710;--soft:#5b5445;--b:#2338d6;--line:#e4dfd2;--red:#c42414}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3{font-family:Archivo,"IBM Plex Sans KR","Apple SD Gothic Neo",sans-serif;font-stretch:112%;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(29px,4vw,44px);max-width:21ch;letter-spacing:-.01em}h3{font-size:20px;line-height:1.25}p{margin:0;max-width:62ch}
+a{color:inherit;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}::selection{background:var(--b);color:#fff}
+.band{padding:clamp(48px,5vw,76px) max(5vw,20px)}.in{max-width:1240px;margin:auto}.soft{color:var(--soft)}
+html:not(.ko) body [lang=ko],html.ko body [lang=en],[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>if(location.hash==='#ko')document.documentElement.classList.add('ko'),document.documentElement.lang='ko'</script>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--y);padding:6px max(5vw,20px)}
+nav .in{display:flex;align-items:center;gap:clamp(14px,2.4vw,32px)}
+nav a{text-decoration:none;font-weight:500;padding:10px 0;white-space:nowrap}nav a:hover{text-decoration:underline}nav a[aria-current]{box-shadow:inset 0 -3px var(--ink)}
+.skip{position:absolute;left:12px;top:-80px;z-index:9;background:var(--ink);color:#fff;padding:12px 18px;border-radius:8px}.skip:focus{top:8px}
+#menu{display:none;font:600 16px "IBM Plex Sans KR",sans-serif;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:6px;background:transparent;color:var(--ink);cursor:pointer}
+nav a:first-child{font:600 18px Archivo,"IBM Plex Sans KR",sans-serif;font-stretch:112%;margin-right:auto}
+#tongue{font:500 16px "IBM Plex Sans KR",sans-serif;color:#fff;background:var(--ink);border:0;border-radius:6px;min-height:44px;padding:0 16px;cursor:pointer;white-space:nowrap}
+#tongue:hover{background:var(--b)}
+@media(max-width:960px){#menu{display:block}nav.open{border-bottom:2px solid var(--ink)}nav .in{flex-wrap:wrap;gap:0 10px}nav a:not(:first-child){display:none;order:5;width:100%;font-size:19px;padding:13px 0;border-top:1px solid #1b171040}nav.open a:not(:first-child){display:block}nav a[aria-current]{box-shadow:none}nav.open a[aria-current]{font-weight:600}}
+</style>
+<a class="skip" href="#research"><span lang="en">Skip the 3D scene</span><span lang="ko">3D 장면 건너뛰기</span></a>
+<nav aria-label="Main"><div class="in">
+  <a href="#top"><span lang="en">Muhammad Sami</span><span lang="ko">사미 무함마드</span></a>
+  <a href="#research"><span lang="en">Research</span><span lang="ko">연구</span></a>
+
+  <a href="#equipment"><span lang="en">Semiconductor</span><span lang="ko">반도체</span></a>
+  <a href="#projects"><span lang="en">Projects</span><span lang="ko">프로젝트</span></a>
+  <a href="#background"><span lang="en">Background</span><span lang="ko">이력</span></a>
+  <a href="#contact"><span lang="en">Contact</span><span lang="ko">연락처</span></a>
+  <a href="resume.html" class="keep"><span lang="en">Résumé</span><span lang="ko">이력서</span></a>
+  <button id="menu" aria-expanded="false"><span lang="en">Menu</span><span lang="ko">메뉴</span></button>
+  <button id="tongue"><span lang="en">한국어</span><span lang="ko">English</span></button>
+</div></nav>
+
+<style>
+#top{background:var(--y);padding:clamp(20px,3vw,40px) max(5vw,20px) clamp(32px,4vw,56px)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 24px;align-items:center}
+h1{font-size:clamp(23px,2vw,28px);line-height:1.15;overflow-wrap:normal}
+.id{display:flex;align-items:center;gap:16px}.id img{flex:none;width:clamp(76px,6.4vw,92px);height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 12%;border-radius:50%;background:#fff}.id p{margin-top:4px;font-weight:500;line-height:1.35}
+.punch{font:600 clamp(38px,4.5vw,66px)/1.04 Archivo,"IBM Plex Sans KR",sans-serif;font-stretch:112%;letter-spacing:-.025em;margin:clamp(22px,2.4vw,34px) 0 0;max-width:none;font-variant-numeric:tabular-nums}.punch>span{display:block}.punch b{font-weight:inherit}.punch .bad{color:#a81509}
+.hero .say{font-size:clamp(19px,1.6vw,22px);line-height:1.45;font-weight:500;margin:clamp(16px,1.6vw,22px) 0 10px;max-width:34em}
+.go2{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.go2 a{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border:2px solid var(--ink);border-radius:8px;font-weight:600;text-decoration:none}.go2 .main{background:var(--ink);color:#fff}@media(max-width:480px){.go2 a{flex:1;justify-content:center;padding:0 10px;white-space:nowrap}}.go2 a:hover{background:var(--b);border-color:var(--b);color:#fff}
+.stage{position:relative}.stage canvas{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab}.stage canvas:active{cursor:grabbing}
+#town{height:clamp(420px,68vh,720px);margin-right:-2vw}
+.fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:none}.flat .fallback{display:block}
+.spin{position:absolute;right:2vw;bottom:0;display:flex;gap:6px}
+.spin button{width:44px;height:44px;border:1.5px solid var(--ink);border-radius:50%;background:transparent;color:var(--ink);cursor:pointer;padding:0}.spin button:hover{background:var(--ink);color:var(--y)}
+.spin svg{display:block;margin:auto}
+.desk{background:var(--ink);color:#fff;border-radius:12px;padding:20px clamp(16px,2.4vw,32px);display:grid;grid-template-columns:auto auto minmax(110px,2fr) minmax(170px,3fr) auto;gap:16px clamp(18px,3vw,44px);align-items:center;margin-top:18px}
+.desk fieldset{border:1.5px solid #6f6857;border-radius:8px;padding:0;margin:0;display:flex;overflow:hidden}
+.desk legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.desk input[type=radio]{position:absolute;opacity:0}
+.desk fieldset label{padding:9px 16px;min-height:44px;cursor:pointer;display:flex;align-items:center;text-align:center;line-height:1.25}
+.desk input:checked+label{background:var(--y);color:var(--ink);font-weight:600}.desk input:focus-visible+label{outline:3px solid #fff;outline-offset:-4px}
+.desk .num label{display:flex;justify-content:space-between}.desk output{font-weight:600;color:var(--y)}
+input[type=range]{width:100%;height:30px;margin:0;accent-color:var(--y);cursor:pointer}
+#play{width:48px;height:48px;border-radius:50%;border:0;background:var(--y);cursor:pointer;padding:0}#play svg{display:block;margin:auto}
+#play[aria-pressed=true] .go,#play[aria-pressed=false] .halt{display:none}
+.tally{display:flex;gap:clamp(18px,2.4vw,36px);margin:0}.tally div{display:flex;flex-direction:column-reverse}
+.tally dt{font-size:14px;line-height:1.3;color:#d5cdb9}.tally dd{margin:0;font:600 28px/1.1 Archivo,sans-serif;font-variant-numeric:tabular-nums}
+#hitbox.bad dd{color:#ff8a7a}
+#note{margin:14px 0 0;max-width:none;font-weight:500;min-height:1.6em}@media(max-width:1100px){#note{min-height:3.2em}}@media(max-width:600px){#note{min-height:4.8em}}.credit{max-width:none;font-size:15px}.trade label{gap:12px}
+.desk:has(+.code){border-radius:12px 12px 0 0}.code{background:var(--ink);color:#fff;border-radius:0 0 12px 12px;border-top:1px solid #4a4434;padding:10px clamp(16px,2.4vw,32px) 16px}.code summary{font-weight:600;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;list-style:none}.code summary::-webkit-details-marker{display:none}.code summary::after{content:'';width:9px;height:9px;border:solid var(--y);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px);margin-left:auto}.code[open] summary::after{transform:rotate(-135deg)}.picks button[aria-pressed=true]{background:var(--y);color:var(--ink);border-color:var(--y)}.code :focus-visible,.desk :focus-visible{outline-color:#fff}code,.line,.src pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.line{display:flex;align-items:center;gap:12px;margin-top:8px;font-size:17px}.line code{color:#d5cdb9;white-space:nowrap}.line input{flex:1;font:inherit;color:var(--y);background:#2b2619;border:1.5px solid #6f6857;border-radius:8px;min-height:48px;padding:0 14px}.line input[aria-invalid=true]{border-color:#ff8a7a}
+.picks{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.picks button,.lab button.b{font:500 16px "IBM Plex Sans KR",sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer}.picks button:hover{background:var(--y);color:var(--ink);border-color:var(--y)}.code p{margin-top:12px;max-width:none;font-size:15px}.code p code{color:var(--y)}
+.src{margin-top:14px}.src summary{cursor:pointer;font-weight:600;padding:8px 0;text-decoration:underline;text-underline-offset:4px}.src pre{margin:8px 0 0;max-height:440px;overflow:auto;background:var(--ink);color:#fff;border-radius:12px;padding:20px;font-size:14px;line-height:1.55;white-space:pre;word-break:normal;overflow-wrap:normal}.src pre i{font-style:normal;color:#e8c766}
+.flat .code{display:none}
+.flat .desk,.flat .spin,.flat #note{display:none}
+@media(max-width:1260px){.desk{grid-template-columns:auto minmax(0,1fr) minmax(0,1fr)}.desk .trade{grid-column:1/-1}.tally{grid-column:1/-1}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}#town{height:min(86vw,480px);margin:6px -10px 0}}
+@media(max-width:600px){.line{flex-wrap:wrap}.line input{flex-basis:100%;font-size:16px;padding:0 10px}.desk{grid-template-columns:auto minmax(0,1fr)}.desk fieldset{grid-column:1/-1}.desk fieldset label{flex:1;justify-content:center;padding-inline:8px}.desk .num:not(.trade){grid-row:1;grid-column:2}.tally{justify-content:space-between}}
+</style>
+<header id="top"><div class="in">
+  <div class="hero">
+    <div>
+      <div class="id"><img src="sami.jpg" width="600" height="750" alt="Portrait of Muhammad Sami"><div><h1><span lang="en">Muhammad Sami</span><span lang="ko">사미 무함마드</span></h1><p><span lang="en">Global Korea Scholarship (GKS) scholar</span><span lang="ko">대한민국 정부초청외국인장학생 (GKS)</span></p></div></div>
+      <p class="punch" lang="en"><span><b data-live="count">36</b> robots.</span> <span data-live="solver">One solver.</span> <span data-live="hit"><b data-live="hits">0</b> collisions.</span></p>
+      <p class="punch" lang="ko"><span>로봇 <b data-live="count">36</b>대.</span> <span data-live="solver">솔버 하나.</span> <span data-live="hit">충돌 <b data-live="hits">0</b>건.</span></p>
+      <p class="say" lang="en">Keeping them apart is what I research. I also test whether a language model can plan it.</p>
+      <p class="say" lang="ko">서로 부딪히지 않게 하는 것이 제 연구입니다. 그 계획을 언어모델이 해낼 수 있는지도 실험합니다.</p>
+      <p lang="en">I study mechatronics at Tech University of Korea, research at MUROS Lab, and lead my final-year project team, which is building a self-driving wheelchair. My second major is semiconductor equipment control, so I also study the machines this kind of software has to run.</p>
+      <p lang="ko">한국공학대학교에서 메카트로닉스를 전공하고 MUROS Lab에서 학부연구생으로 연구하며, 자율주행 휠체어를 만드는 졸업작품 팀의 팀장입니다. 반도체부품장비제어를 복수전공해, 이런 소프트웨어가 움직일 장비도 함께 공부하고 있습니다.</p>
+      <p class="go2"><a class="main" href="#projects"><span lang="en">See my projects</span><span lang="ko">프로젝트 보기</span></a><a href="resume.html"><span lang="en">Read my résumé</span><span lang="ko">이력서 보기</span></a></p>
+    </div>
+    <div class="stage" id="town">
+      <img class="fallback" src="preview.jpg" alt="Vehicles driving and flying through a small town with a river">
+      <div class="spin">
+        <button id="left" aria-label="Turn view left"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 3 5 9l6 6"/></svg></button>
+        <button id="right" aria-label="Turn view right"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="m7 3 6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <p id="note" aria-live="polite">
+    <span data-k="start"><span lang="en">This town is live. Tap the bridge to close it, tap a robot to see its route, or drag to turn the view.</span><span lang="ko">실시간으로 움직이는 마을입니다. 다리를 누르면 막히고, 로봇을 누르면 경로가 보이며, 끌면 시점이 돌아갑니다.</span></span>
+    <span data-k="mu" hidden><span lang="en">Every vehicle has just replanned. Here flying is 3 times faster than driving but uses 13 times the power, the figures measured by Araki et al.</span><span lang="ko">모든 차량이 경로를 다시 계산했습니다. 비행은 주행보다 3배 빠르지만 전력은 13배 듭니다. Araki 등이 측정한 값입니다.</span></span>
+    <span data-k="bridge" hidden><span lang="en">The bridge is closed, so the river can only be crossed by air. Tap it again to reopen it.</span><span lang="ko">다리가 막혀 강은 하늘로만 건널 수 있습니다. 다시 누르면 열립니다.</span></span>
+    <span data-k="solo" hidden><span lang="en">Now every vehicle takes its own cheapest route and ignores the others. Red ones have just collided.</span><span lang="ko">이제 각 차량이 다른 차량을 무시하고 가장 싼 경로로만 움직입니다. 빨간 차량은 방금 충돌했습니다.</span></span>
+    <span data-k="follow" hidden><span lang="en">Following this vehicle. The blue line is its cheapest route to the ring; it leaves that line when it has to give way.</span><span lang="ko">선택한 차량입니다. 파란 선은 목표까지 비용이 가장 낮은 경로이며, 양보가 필요하면 이 선을 벗어납니다.</span></span>
+    <span data-k="ok" hidden><span lang="en">The road has changed and every route was recomputed. Tap a red block to reopen it.</span><span lang="ko">도로가 바뀌어 모든 경로를 다시 계산했습니다. 빨간 블록을 누르면 다시 열립니다.</span></span>
+    <span data-k="cut" hidden><span lang="en">Closing that road would leave a dead end, and this planner only guarantees progress when every point lies on a loop. Try another.</span><span lang="ko">그 길을 막으면 막다른 길이 생깁니다. 이 알고리즘은 모든 지점이 순환 경로 위에 있을 때만 진행을 보장하므로 다른 길을 골라 주세요.</span></span>
+    <span data-k="busy" hidden><span lang="en">A vehicle is on that stretch. Try again once it has passed.</span><span lang="ko">차량이 지나는 중입니다. 지나간 뒤 다시 눌러 주세요.</span></span>
+    <span data-k="fixed" hidden><span lang="en">Tap a stretch of road between two junctions, or the bridge.</span><span lang="ko">교차로 사이의 도로나 다리를 눌러 주세요.</span></span>
+  </p>
+  <div class="desk">
+    <button id="play" aria-label="Run the simulation" aria-pressed="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="#1b1710"><path class="go" d="M5 2l13 8-13 8z"/><path class="halt" d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg></button>
+    <fieldset><legend>Planning mode</legend>
+      <input type="radio" name="mode" id="modeOn" value="on" checked><label for="modeOn"><span lang="en">Plan together</span><span lang="ko">함께 계획</span></label>
+      <input type="radio" name="mode" id="modeOff" value="off"><label for="modeOff"><span lang="en">Each on its own</span><span lang="ko">각자 계획</span></label>
+    </fieldset>
+    <div class="num"><label for="count"><span><span lang="en">Vehicles</span><span lang="ko">차량 수</span></span><output id="countOut" for="count">36</output></label><input type="range" id="count" min="4" max="100" value="36"></div>
+    <div class="num trade"><label for="mu"><span lang="en">Save time</span><span lang="ko">시간 절약</span><span lang="en">Save energy</span><span lang="ko">에너지 절약</span></label><input type="range" id="mu" min="0" max="100" value="50"></div>
+    <dl class="tally">
+      <div><dt><span lang="en">flying now</span><span lang="ko">비행 중</span></dt><dd id="aloft">0</dd></div>
+      <div><dt><span lang="en">goals reached</span><span lang="ko">목표 도달</span></dt><dd id="done">0</dd></div>
+      <div id="hitbox"><dt><span lang="en">collisions</span><span lang="ko">충돌</span></dt><dd id="hits">0</dd></div>
+    </dl>
+  </div>
+  <details class="code"><summary id="ruleName"><span lang="en">The rule every vehicle follows. Change it.</span><span lang="ko">모든 차량이 따르는 규칙입니다. 바꿔 보세요.</span></summary>
+    <div class="line"><code>cost =</code><input id="rule" aria-labelledby="ruleName" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="ruleNote" value="mu * energy + (1 - mu) * time"></div>
+    <div class="picks"><button aria-pressed="true" data-rule="mu * energy + (1 - mu) * time"><span lang="en">Araki et al.</span><span lang="ko">Araki 등의 규칙</span></button><button aria-pressed="false" data-rule="time + 20 * flying"><span lang="en">Hate flying</span><span lang="ko">비행 회피</span></button><button aria-pressed="false" data-rule="time + 5 * (1 - flying)"><span lang="en">Hate driving</span><span lang="ko">주행 회피</span></button><button aria-pressed="false" data-rule="time + 9 * climbing"><span lang="en">Hate climbing</span><span lang="ko">상승 회피</span></button></div>
+    <p id="ruleNote" aria-live="polite"><span data-k="start"><span lang="en">You can use <code>mu</code> (the slider), <code>energy</code>, <code>time</code>, <code>flying</code>, <code>climbing</code>, <code>min</code> and <code>max</code>.</span><span lang="ko"><code>mu</code>(슬라이더), <code>energy</code>, <code>time</code>, <code>flying</code>, <code>climbing</code>, <code>min</code>, <code>max</code>를 쓸 수 있습니다.</span></span><span data-k="good" hidden><span lang="en">Accepted. The whole fleet has replanned with your rule.</span><span lang="ko">적용했습니다. 모든 차량이 이 규칙으로 다시 계획했습니다.</span></span><span data-k="bad" hidden><span lang="en">Not valid yet, near <code class="what"></code>. The fleet is still using the last rule that worked.</span><span lang="ko"><code class="what"></code> 근처를 확인해 주세요. 차량은 마지막으로 올바른 규칙을 계속 쓰고 있습니다.</span></span></p>
+  </details>
+  <p class="credit"><span lang="en">The drive-or-fly choice follows <a href="https://hdl.handle.net/1721.1/132592">Araki et al., ICRA 2017</a>. Collisions are avoided with PIBT, by Okumura et al.</span><span lang="ko">주행과 비행의 선택은 <a href="https://hdl.handle.net/1721.1/132592">Araki 등 (ICRA 2017)</a>의 방식을, 충돌 회피는 Okumura 등의 PIBT를 따랐습니다.</span></p>
+  <details class="src" data-src="planner.js"><summary><span lang="en">Read the planner behind this scene</span><span lang="ko">이 장면을 움직이는 코드 보기</span></summary><pre tabindex="0">…</pre></details>
+</div></header>
+
+<style>
+#glance{background:var(--ink);color:#fff;padding:clamp(28px,3.4vw,48px) max(5vw,20px)}#glance ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 36px}
+#glance a{display:block;text-decoration:none;height:100%;line-height:1.5}#glance b{display:block;font:600 clamp(21px,2vw,27px)/1.2 Archivo,"IBM Plex Sans KR",sans-serif;color:var(--y);margin-bottom:8px}#glance a:hover b{text-decoration:underline;text-underline-offset:5px}#glance :focus-visible{outline-color:var(--y)}
+@media(max-width:860px){#glance ul{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){#glance ul{grid-template-columns:minmax(0,1fr);gap:18px}}
+</style>
+<section id="glance" aria-label="At a glance"><ul class="in">
+  <li><a href="#research"><b><span lang="en">Paper presented</span><span lang="ko">논문 발표</span></b><span lang="en">Language models for multi-agent path finding, ICROS-KROS 2026. A second paper is submitted to KRoC 2027.</span><span lang="ko">언어모델 기반 다중 에이전트 경로 탐색, ICROS-KROS 2026. 후속 논문은 KRoC 2027에 제출했습니다.</span></a></li>
+  <li><a href="#projects"><b><span lang="en">Second place</span><span lang="ko">2위</span></b><span lang="en">6th Intelligent Robot Technology Idea Competition, leading the WHEELIX team</span><span lang="ko">제6회 지능형로봇 기술활용 아이디어 경진대회, WHEELIX 팀장</span></a></li>
+  <li><a href="#background"><b><span lang="en">Third place</span><span lang="ko">3위</span></b><span lang="en">7th President's Cup Robot Programming Competition, team result</span><span lang="ko">제7회 총장배 로봇 프로그래밍 경진대회, 팀 수상</span></a></li>
+  <li><a href="#equipment"><b><span lang="en">Two-month internship</span><span lang="ko">2개월 인턴십</span></b><span lang="en">assembling semiconductor equipment at LINE TECHNICS</span><span lang="ko">LINE TECHNICS에서 반도체 장비 조립</span></a></li>
+</ul></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px clamp(32px,6vw,88px)}.two p+p{margin-top:16px}
+.ways{display:grid;gap:26px;margin:0}
+.way{border-top:2px solid var(--ink);padding-top:14px}.way p{margin:4px 0 12px}
+.row{display:grid;grid-template-columns:6.5em minmax(0,1fr);align-items:center;position:relative;margin:8px 0}.row i{display:inline-block;height:34px;border-radius:4px;background:var(--b);vertical-align:middle}.row i.b{background:#fff;border:2px solid var(--b)}
+.row{grid-template-columns:6.5em minmax(0,1fr)}.track{white-space:nowrap}.row b{font:600 20px Archivo,sans-serif;margin-left:10px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:clamp(40px,5vw,64px) 0 0;padding:0}
+.facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.facts dd{margin:0;font:600 clamp(44px,7vw,88px)/1 Archivo,sans-serif;font-stretch:112%;color:var(--b)}.facts dt{line-height:1.4;margin-top:8px;max-width:26ch}
+.papers{list-style:none;padding:0;margin:clamp(40px,5vw,64px) 0 0}
+.papers li{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,7fr) minmax(0,3fr);gap:6px 32px;padding:20px 0;border-top:1px solid var(--line)}.papers b{font-weight:600}
+@media(max-width:760px){.two,.papers li{grid-template-columns:minmax(0,1fr)}.facts dt{font-size:15px}}
+@media(max-width:480px){.facts{gap:14px}}
+</style>
+<section class="band" id="research"><div class="in">
+  <div class="two">
+    <div>
+      <h2><span lang="en">Can a large language model plan collision-free routes for a robot fleet?</span><span lang="ko">대형언어모델이 로봇 군집의 충돌 없는 경로를 계획할 수 있을까?</span></h2>
+      <div lang="en" style="margin-top:24px"><p>I ran GPT-6 Astra and Claude Fable 5.1 on 30 multi-agent path finding (MAPF) problems with up to 24 agents, and had each model plan in two ways: the whole route at once, or one step at a time.</p><p>Earlier work favoured step-by-step planning. I found that the better method depends on the model. GPT-6 Astra solved more problems in one shot. Claude Fable 5.1 solved more step by step, at 4.5 times the cost.</p></div>
+      <div lang="ko" style="margin-top:24px"><p>최대 24대의 에이전트가 있는 다중 에이전트 경로 탐색(MAPF) 문제 30개를 GPT-6 Astra와 Claude Fable 5.1에게 풀게 했습니다. 전체 경로를 한 번에 계획하는 방식과 한 단계씩 계획하는 방식을 비교했습니다.</p><p>선행 연구는 단계별 계획이 더 낫다고 보고했지만, 제 실험에서는 더 나은 방식이 모델에 따라 달랐습니다. GPT-6 Astra는 일괄 계획에서 더 많은 문제를 풀었고, Claude Fable 5.1은 단계별 계획에서 더 많이 풀었지만 비용이 4.5배 들었습니다.</p></div>
+    </div>
+    <div class="ways">
+      <div class="way"><h3>GPT-6 Astra</h3><p class="soft"><span lang="en">Problems solved, of the 28 run both ways</span><span lang="ko">두 방식으로 모두 실행한 28개 문제의 해결률</span></p><div class="row"><span><span lang="en">One shot</span><span lang="ko">일괄</span></span><span class="track"><i class="a" style="width:50.9%"></i><b>82.1%</b></span></div><div class="row"><span><span lang="en">Step by step</span><span lang="ko">단계별</span></span><span class="track"><i class="b" style="width:39.9%"></i><b>64.3%</b></span></div><p><span lang="en">Step by step cost 6.3 times as much and solved 5 fewer.</span><span lang="ko">단계별 계획은 비용이 6.3배 들고 5개를 덜 풀었습니다.</span></p></div>
+      <div class="way"><h3>Claude Fable 5.1</h3><p class="soft"><span lang="en">Problems solved, of the 21 run both ways</span><span lang="ko">두 방식으로 모두 실행한 21개 문제의 해결률</span></p><div class="row"><span><span lang="en">One shot</span><span lang="ko">일괄</span></span><span class="track"><i class="a" style="width:38.4%"></i><b>61.9%</b></span></div><div class="row"><span><span lang="en">Step by step</span><span lang="ko">단계별</span></span><span class="track"><i class="b" style="width:44.3%"></i><b>71.4%</b></span></div><p><span lang="en">Step by step cost 4.5 times as much and solved 2 more.</span><span lang="ko">단계별 계획은 비용이 4.5배 들고 2개를 더 풀었습니다.</span></p></div>
+    </div>
+  </div>
+  <p class="soft" style="margin-top:28px"><span lang="en">Limits: one sample per problem, and nine of Claude's step-by-step maze runs never ran because the API budget ran out. Its gain of two equals its two one-shot failures at an earlier, lower output cap.</span><span lang="ko">한계: 문제당 표본이 하나이고, API 예산이 소진되어 Claude의 단계별 미로 실행 9건은 수행하지 못했습니다. Claude가 더 푼 2개는 더 낮은 출력 한도에서 실패한 일괄 계획 2건과 같은 수입니다.</span></p>
+  <ul class="papers">
+    <li><span class="soft"><span lang="en">December 2026</span><span lang="ko">2026년 12월</span></span><span><b><span lang="en">Performance Evaluation of Large Language Models in Multi-Agent Path Finding</span><span lang="ko">대형언어모델 멀티에이전트 경로탐색 성능 평가</span></b><br><span lang="en">Muhammad Sami and Gyuho Eoh. 2026 ICROS-KROS Honam·Jeju Grand Joint Conference.</span><span lang="ko">무함마드 사미, 어규호. 2026 ICROS-KROS 호남·제주 그랜드 합동 학술대회.</span></span><span><span lang="en">Poster P-22, presented</span><span lang="ko">포스터 발표 (P-22)</span></span></li>
+    <li><span class="soft"><span lang="en">November 2026</span><span lang="ko">2026년 11월</span></span><span><b><span lang="en">Model-Dependent Choice of Planning Paradigm in LLM-Based Multi-Agent Path Finding</span><span lang="ko">대형언어모델 기반 멀티에이전트 경로탐색에서 계획 방식 선택의 모델 의존성</span></b><br><span lang="en">Extended version, by the same authors. Korea Robotics Society Annual Conference, KRoC 2027.</span><span lang="ko">동일 저자의 확장 논문. 한국로봇종합학술대회 KRoC 2027.</span></span><span><span lang="en">Submitted</span><span lang="ko">제출</span></span></li>
+    <li><span class="soft"><span lang="en">Now</span><span lang="ko">현재</span></span><span><b><span lang="en">Path planning for robots that drive and fly</span><span lang="ko">주행과 비행을 함께 하는 로봇의 경로 계획</span></b><br><span lang="en">3D MAPF. Each vehicle has to decide when flying is worth the energy, while the whole fleet stays apart. The town above shows the problem, and <a href="#mapf">the solver in AAIP</a> handles up to 80 vehicles.</span><span lang="ko">3차원 MAPF 연구입니다. 각 차량은 비행에 쓸 에너지가 아깝지 않은 순간을 판단해야 하고, 전체 차량은 서로 충돌하지 않아야 합니다. 맨 위의 마을이 이 문제를 보여 주며, <a href="#mapf">AAIP의 솔버</a>는 80대까지 계획합니다.</span></span><span><span lang="en">Started December 2026</span><span lang="ko">2026년 12월 시작</span></span></li>
+  </ul>
+</div></section>
+
+<style>
+.lab{border-radius:14px;overflow:hidden;margin-top:36px}.lab .stage{height:clamp(320px,38vw,480px)}.panel{padding:20px clamp(16px,2.4vw,32px) 26px}.panel .bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}.panel .bar dl{display:flex;gap:28px;margin:0 0 0 auto}.panel dl div{display:flex;flex-direction:column-reverse}.panel dt{font-size:14px;line-height:1.3}.panel dd{margin:0;font:600 26px/1.15 Archivo,sans-serif;font-variant-numeric:tabular-nums}.lab #gate{height:clamp(270px,36vw,440px)}.live{margin-top:14px;max-width:none;min-height:3.2em}
+.shout{font-size:clamp(25px,3.2vw,40px);line-height:1.1;letter-spacing:-.02em}.shout b{font-weight:inherit;color:var(--y);font-variant-numeric:tabular-nums}
+.jump small{font:500 15px/1 "IBM Plex Sans KR",sans-serif;white-space:nowrap}.lead h2{margin-bottom:18px}.lead p{margin:0 0 12px}.lead{margin-top:clamp(48px,5vw,76px)}.real{margin-top:clamp(36px,4vw,56px);align-items:center}.real video{display:block;width:100%;height:auto;border-radius:12px;background:var(--ink)}.real h3{margin-bottom:12px;font-size:24px}
+.hud{background:#05070d;color:#e9f2ff}.hud .screen{position:relative;height:clamp(480px,50vw,640px);overflow:hidden}#alphaStage{position:absolute;inset:0;transition:filter .7s,opacity .7s}#alphaStage.off{filter:brightness(0)}#alphaStage canvas{display:block;width:100%;height:100%}#alphaStage .stand{width:100%;height:100%;object-fit:cover}#alphaStage.on .stand{display:none}
+.talk{position:absolute;left:0;right:0;bottom:0;padding:90px 42% 20px clamp(16px,2.4vw,32px);background:linear-gradient(transparent,#05070dd9 45%);pointer-events:none;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end;gap:4px}.talk p{max-width:none}#alphaState{align-self:flex-start;border:1.5px solid #2f6bff;border-radius:99px;padding:3px 14px;font-weight:600;font-size:15px;background:#05070dcc}#alphaState[data-s=listening]{border-color:#19e3e3}#alphaState[data-s=thinking]{border-color:#a97bff}#alphaState[data-s=speaking]{border-color:#1fa2ff}#alphaState[data-s=warning]{border-color:#ffb020;color:#ffcf7a}#alphaState[data-s=error]{border-color:#ff5c6c;color:#ff9aa5}
+#alphaYou{color:#a9bddc}#alphaSays{font-size:clamp(19px,1.8vw,24px);line-height:1.4;font-weight:500;min-height:1.4em}#alphaTool{color:#6fd6ff;font-size:14px;min-height:1.6em}
+#alphaStage{scroll-margin-top:72px}#alphaDesk{z-index:1;position:absolute;right:clamp(16px,3vw,40px);top:50%;transform:translateY(-50%);width:min(36%,400px)}.win,.card{background:#0a1424f2;border:1.5px solid #2b6cb0;border-radius:12px;padding:18px 20px;display:grid;gap:10px;animation:rise .35s cubic-bezier(.16,1,.3,1)}@keyframes rise{from{opacity:0;transform:translateY(18px) scale(.97)}}#alphaDesk .cap{font-weight:600;color:#6fd6ff;font-size:15px}.card{border-color:#ffb020}.card .warn{color:#ffb020!important}.card strong{font-size:21px;line-height:1.3;font-weight:600}.soft2{color:#a9bddc;font-size:15px}.soft2.no{color:#ff9aa5;font-weight:600}#alphaDesk .quote{border-top:1px solid #29456b;padding-top:10px}.note{background:#fff;color:#111;border-radius:6px;min-height:110px;padding:12px 14px;font:18px ui-monospace,Consolas,monospace}.big2{font-size:22px;line-height:1.5;min-height:1.5em;font-weight:500}.ur{font-size:25px}.win ul{margin:0;padding-left:20px;display:grid;gap:8px;min-height:150px;align-content:start}.gone{text-decoration:line-through;color:#a9bddc}.huge{font:600 88px/1 Archivo,sans-serif;font-variant-numeric:tabular-nums;color:#ffb020}.evil{color:#ff9aa5;border:1.5px dashed #ff5c6c;border-radius:8px;padding:8px 12px}
+.card input{font:18px ui-monospace,Consolas,monospace;min-height:48px;border-radius:8px;border:1.5px solid #6b86ad;background:#05070d;color:#fff;padding:0 14px;width:100%}.row2{display:flex;flex-wrap:wrap;gap:10px}.hud .row2 .go{background:var(--y);color:var(--ink);border-color:var(--y)}.shake{animation:shake .4s}@keyframes shake{20%,60%{transform:translateX(-9px)}40%,80%{transform:translateX(9px)}}
+.lab .b{border-radius:8px}.hud .panel .picks{margin-top:16px}.hud #alphaVoice[aria-pressed=true]{background:var(--y);color:var(--ink)}.hud .danger{border-color:#ff5c6c;color:#ffb3bb}.hud .danger:hover{background:#ff5c6c!important;color:#1b0508!important}.hud .credit{margin-top:14px;color:#c7d5ea}.hud .src summary{color:#fff}.hud .src pre{background:#0d1728}.hud :focus-visible{outline-color:var(--y)}
+@media(max-width:760px){.hud{display:flex;flex-direction:column;padding-bottom:22px}.hud .screen,.hud .panel{display:contents}#alphaStage{position:relative;height:80vw}.talk{position:static;padding:12px 16px 0;min-height:132px;background:none;justify-content:flex-start}.hud .shout{order:1;padding:14px 16px 0}.hud .panel .picks{order:2;flex-wrap:nowrap;overflow-x:auto;margin:14px 0 0;padding:4px 16px 8px;scrollbar-width:none}.hud .picks button{flex:none}.hud .panel .two2{order:4}#alphaDesk{order:3;position:static;transform:none;width:auto;padding:10px 16px 0}.hud .credit,.hud .src{order:5;margin-inline:16px}}
+.night{background:var(--ink);color:#fff}.night dd{color:var(--y)}.night .src summary{color:#fff}.night .src pre{background:#2b2619}.night :focus-visible{outline-color:var(--y)}.rnd{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--y);cursor:pointer;padding:0}.rnd svg{display:block;margin:auto}.rnd[aria-pressed=true] .go,.rnd[aria-pressed=false] .halt{display:none}.lab button.b:hover:not(:disabled){background:var(--y);color:var(--ink);border-color:var(--y)}.tick{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}.tick input{width:22px;height:22px;accent-color:var(--y)}
+.day{background:#dfe4ff}.day button.b:disabled{opacity:.42;cursor:default}.day #approve:not(:disabled){background:var(--ink);color:#fff}.tag{position:absolute;left:0;top:0;pointer-events:none;background:#fff;border-radius:6px;padding:3px 9px;font-size:14px;font-weight:600;line-height:1.35;white-space:nowrap}.stage{overflow:hidden}
+.flat .lab .stage,.flat .panel .bar,.flat .live{display:none}@media(max-width:600px){.lab{margin-inline:-10px}.lab .stage{height:92vw}.lab #gate{height:66vw}.panel .bar dl{margin:0;width:100%;justify-content:space-between}.tag{font-size:12px;padding:2px 6px}}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:16px 0 0;padding:0;border:2px solid var(--ink);border-radius:12px;overflow:hidden}
+.flow li{padding:18px clamp(12px,1.8vw,24px);line-height:1.4}.flow li+li{border-left:2px solid var(--ink)}.flow li{display:flex;flex-direction:column;gap:6px}.flow b{font-weight:600;font-size:19px}.flow em{font-style:normal;font-weight:600;margin-top:auto;padding-top:10px}.mine{margin-top:40px}.flow .me{background:var(--y)}
+.plan{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin:32px 0 0;padding:0}
+.plan li{border-top:4px solid var(--line);padding:12px 16px 0 0;line-height:1.45}.plan li.ok{border-color:var(--b)}.plan b{display:block;font-weight:600}
+.jump{list-style:none;padding:0;margin:clamp(24px,3vw,36px) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:2px solid var(--ink)}.jump a{display:block;height:100%;padding:16px 20px 18px 0;text-decoration:none;line-height:1.4}.jump b{display:block;font:600 20px/1.3 Archivo,sans-serif;font-stretch:112%}.jump a:hover b{color:var(--b);text-decoration:underline;text-underline-offset:4px}@media(max-width:760px){.jump{grid-template-columns:minmax(0,1fr)}.jump li+li{border-top:1px solid var(--line)}.jump a{padding:13px 0}}
+@media(min-width:761px){.mapf{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}.mapf{scroll-margin-top:90px}.say2{margin-top:clamp(36px,4vw,56px)}.say2 h3{font-size:24px}.say2 dl{margin:14px 0 0;border-top:2px solid var(--ink)}.say2 dl div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2px 32px;padding:12px 0;border-bottom:1px solid var(--line)}.say2 dt{font-weight:600}.say2 dd{margin:0}.say2 summary{font:600 20px/1.3 Archivo,"IBM Plex Sans KR",sans-serif;cursor:pointer;padding:10px 0;margin-top:22px}.say2 ul{list-style:none;padding:0;margin:8px 0 22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 36px;line-height:1.5}.say2 li b{display:block;font-weight:600}.say2 .soft{max-width:75ch}@media(max-width:860px){.say2 ul{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.say2 dl div,.say2 ul{grid-template-columns:minmax(0,1fr)}.say2 ul{gap:14px}}
+.result{margin-top:clamp(32px,4vw,48px);border-top:2px solid var(--ink);padding-top:20px}.result h3{font-size:24px}.result table{width:100%;border-collapse:collapse;margin:14px 0 16px}.result caption{text-align:left;padding-bottom:12px}.result th{font-weight:500;text-align:left;width:1%;white-space:nowrap;padding:9px 24px 9px 0}.result td:last-child{width:3.2em;text-align:right;font:600 24px/1 Archivo,sans-serif;font-variant-numeric:tabular-nums}.result i{display:block;height:22px;background:#b9b3a3;border-radius:3px}.result .top i{background:var(--b)}.result .top th{font-weight:600}.result .soft{max-width:75ch}@media(max-width:600px){.result tr{display:grid;grid-template-columns:1fr auto;align-items:center;padding:8px 0}.result th{grid-column:1/3;width:auto;white-space:normal;padding:0 0 6px}}
+.alpha{margin-top:clamp(48px,5vw,76px);align-items:center}.alpha video{display:block;width:100%;height:auto;border-radius:12px;background:var(--ink)}.alpha h2{margin-bottom:20px}@media(min-width:761px){.wide{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}.alpha img{display:block;width:100%;height:auto;border-radius:12px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(32px,6vw,88px);margin-top:clamp(48px,6vw,80px)}.pair>div{border-top:2px solid var(--ink);padding-top:16px}.pair p{margin-top:8px}
+@media(max-width:760px){.flow,.pair{grid-template-columns:minmax(0,1fr)}.flow li+li{border-left:0;border-top:2px solid var(--ink)}.plan{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 0}}
+</style>
+<section class="band" id="equipment"><div class="in">
+  <div class="arm">
+    <div class="stage" id="scara"></div>
+    <div>
+      <h2><span lang="en">From paths on a map to a wafer on a blade</span><span lang="ko">지도 위의 경로에서 블레이드 위의 웨이퍼까지</span></h2>
+      <p lang="en">In a wafer-transfer competition, my team programmed a mobile SCARA robot to carry wafers from one tray to another within four minutes. This replays the real joint angles from our program for one stop of three wafers.</p>
+      <p lang="ko">이송 로봇 경진대회에서 저희 팀은 4분 안에 웨이퍼를 한 트레이에서 맞은편 트레이로 옮기도록 이동형 SCARA 로봇을 프로그래밍했습니다. 이 화면은 한 정차 위치에서 웨이퍼 3장을 옮기는 실제 프로그램의 관절 각도를 그대로 재생합니다.</p>
+      <p lang="en">Watch the wrist: it turns against the other two joints so the fork stays square to the tray all the way in.</p>
+      <p lang="ko">손목을 보세요. 다른 두 관절과 반대로 돌면서 포크가 끝까지 트레이와 직각을 유지합니다.</p>
+      <div class="now"><button id="armPlay" aria-label="Run the arm" aria-pressed="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="#1b1710"><path class="go" d="M5 2l13 8-13 8z"/><path class="halt" d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg></button>
+        <span><b id="stepName"><span data-k="approach" hidden><span lang="en">Approach the green tray</span><span lang="ko">초록 트레이 접근</span></span><span data-k="insert" hidden><span lang="en">Slide the fork under the wafer</span><span lang="ko">웨이퍼 아래로 포크 넣기</span></span><span data-k="lift" hidden><span lang="en">Lift</span><span lang="ko">들어 올리기</span></span><span data-k="withdraw" hidden><span lang="en">Withdraw the fork</span><span lang="ko">포크 빼기</span></span><span data-k="carry" hidden><span lang="en">Carry across, slowly</span><span lang="ko">천천히 맞은편으로 이동</span></span><span data-k="place" hidden><span lang="en">Enter the red tray</span><span lang="ko">빨간 트레이에 넣기</span></span><span data-k="lower" hidden><span lang="en">Set the wafer down</span><span lang="ko">웨이퍼 내려놓기</span></span><span data-k="fold" hidden><span lang="en">Fold the arm</span><span lang="ko">팔 접기</span></span></b><br><span lang="en">Wafers moved: </span><span lang="ko">옮긴 웨이퍼: </span><span id="waferNo">0</span></span></div>
+      <dl class="joints">
+        <div><dt><span lang="en">J1, shoulder</span><span lang="ko">J1 어깨</span></dt><dd id="q1">0°</dd></div>
+        <div><dt><span lang="en">J2, elbow</span><span lang="ko">J2 팔꿈치</span></dt><dd id="q2">0°</dd></div>
+        <div><dt><span lang="en">J3, wrist</span><span lang="ko">J3 손목</span></dt><dd id="q3">0°</dd></div>
+      </dl>
+      <p class="fine"><span lang="en">Tray spacing, fork length and speed are adjusted so you can see them.</span><span lang="ko">트레이 간격, 포크 길이, 속도는 잘 보이도록 조정했습니다.</span></p>
+    </div>
+  </div>
+  <div class="match">
+    <video controls muted playsinline preload="none" poster="wafer.jpg" width="540" height="760" aria-label="The team's robot moving a wafer from a green tray to a red tray on match day"><source src="wafer.mp4" type="video/mp4"></video>
+    <div><h2><span lang="en">280 points on match day, and no wafer dropped</span><span lang="ko">대회 당일 280점, 떨어뜨린 웨이퍼 0장</span></h2>
+      <p lang="en">The robot moved all four wafers from green trays to red ones and dropped none. The official score credits three of those placements.</p>
+      <p lang="ko">로봇은 웨이퍼 4장을 모두 초록 트레이에서 빨간 트레이로 옮겼고, 한 장도 떨어뜨리지 않았습니다. 공식 점수에는 그중 3장의 반입이 인정되었습니다.</p>
+      <p lang="en">I was one of the team's two software developers. We built a teaching tool over the serial port, tuned the stopping position and joint angles, and tried strategies in a 3D simulator. When the fork scraped a tray, we traced it to a 3.5° twist and recalculated the path, which cut the sideways slip from as much as 12 mm to 1.5 mm or less.</p>
+      <p lang="ko">저는 소프트웨어 담당 2명 중 한 명이었습니다. 시리얼 티칭 도구를 만들고, 정지 위치와 관절 각도를 조정하고, 3D 시뮬레이터로 전략을 검증했습니다. 포크가 트레이를 긁는 원인이 3.5° 틀어짐임을 찾아 경로를 다시 계산했고, 최대 12mm이던 옆 밀림을 1.5mm 이하로 줄였습니다.</p>
+      <p class="fine"><span lang="en">Team Doped Up, 2026 Semiconductor Wafer Transfer Robot Competition, 7 December 2026.</span><span lang="ko">Doped Up 팀, 2026 반도체 웨이퍼 이송로봇 경진대회, 2026년 12월 7일.</span></p>
+      <p><a href="https://github.com/SAMIJAVED217/wafer-transfer-robot"><span lang="en">Firmware, full match video and calibration notes on GitHub</span><span lang="ko">GitHub에서 펌웨어, 전체 경기 영상, 캘리브레이션 기록 보기</span></a></p></div>
+  </div>
+  <div class="trio">
+    <div><h3>LINE TECHNICS</h3><p lang="en">Engineering intern, July to August 2026. Assembled semiconductor equipment, electrical control cabinets and inverters on a production line.</p><p lang="ko">2026년 7월~8월 엔지니어링 인턴. 생산 라인에서 반도체 장비, 전기 제어반, 인버터를 조립했습니다.</p></div>
+    <div><h3><span lang="en">Second major</span><span lang="ko">복수전공</span></h3><p lang="en">Semiconductor components and equipment control. Completed so far: semiconductor engineering, manufacturing process, equipment, materials and components, and control engineering for equipment.</p><p lang="ko">반도체부품장비제어전공. 반도체공학, 제조공정, 장비, 소재·부품, 반도체장비 제어공학을 이수했습니다.</p></div>
+    <div><h3><span lang="en">SeoulTech S-Fab</span><span lang="ko">서울과학기술대학교 S-Fab</span></h3><p lang="en">Fab and equipment program, November 2026. Operated a probe station hands-on and gained experience with other semiconductor processes and equipment in the fab.</p><p lang="ko">2026년 11월 팹 및 장비 활용 프로그램. 프로브 스테이션을 직접 다루고, 팹의 다른 반도체 공정과 장비도 경험했습니다.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="projects"><div class="in">
+  <h2 class="big"><span lang="en">Projects you can test, not just read about</span><span lang="ko">읽기만 하지 않고 직접 시험해 보는 프로젝트</span></h2>
+  <ul class="jump">
+    <li><a href="#aaip"><b>AAIP</b><span lang="en">Monitors critical sites and plans paths for swarms that drive and fly, without collisions</span><span lang="ko">중요 시설 모니터링과, 주행하고 비행하는 군집의 충돌 없는 경로 계획</span></a></li>
+    <li><a href="#alpha"><b>ALPHA</b><span lang="en">A voice-first AI companion for Windows that can see, remember, teach, translate and act on your computer</span><span lang="ko">보고, 기억하고, 가르치고, 통역하며 컴퓨터를 직접 조작하는 Windows용 음성 중심 AI 동반자</span></a></li>
+    <li><a href="#wheelix"><b>WHEELIX <small><span lang="en">(Team Lead)</span><span lang="ko">(팀장)</span></small></b><span lang="en">Autonomous multimodal smart wheelchair with a toilet assistance system, in development</span><span lang="ko">화장실 이용 보조 시스템을 갖춘 자율주행 멀티모달 스마트 휠체어 (개발 중)</span></a></li>
+    <li><a href="#embedded"><b>STM32</b><span lang="en">Firmware at register level</span><span lang="ko">레지스터 수준 펌웨어</span></a></li>
+  </ul>
+  <div class="two alpha wide" id="aaip">
+    <div><h2><span lang="en">AAIP, drone fleets planned before take-off</span><span lang="ko">이륙 전에 계획하는 드론 군집, AAIP</span></h2>
+      <p lang="en">AAIP is a working prototype for monitoring critical sites. It puts drones, cameras and sensors on one map, plans the flights, finds what changed and builds a report. A person approves every mission, and it never tracks people or controls aircraft.</p>
+      <p lang="ko">AAIP는 중요 시설을 모니터링하는 플랫폼으로, 현재 동작하는 시제품입니다. 드론, 카메라, 센서를 하나의 지도에 모아 비행을 계획하고, 달라진 곳을 찾아 보고서를 만듭니다. 모든 임무는 사람이 승인하며, 사람을 추적하거나 항공기를 제어하지 않습니다.</p>
+      <p lang="en">FastAPI, PostGIS, OpenCV, Next.js. 219 backend tests. All data is simulated, the aerial picture is AI-generated, and no real drone is connected.</p>
+      <p lang="ko">FastAPI, PostGIS, OpenCV, Next.js. 백엔드 테스트 219개. 모든 데이터는 시뮬레이션이고 항공 사진은 AI로 생성했으며, 실제 드론은 연결되어 있지 않습니다.</p>
+      <p><a href="https://github.com/SAMIJAVED217/aaip"><span lang="en">AAIP on GitHub</span><span lang="ko">GitHub에서 AAIP 보기</span></a></p></div>
+    <a href="aaip-map.jpg"><img src="aaip-map.jpg" width="1077" height="612" alt="AAIP operational picture: a fictional coastal power station seen from above, with three monitored areas, event markers and the solar field selected"></a>
+  </div>
+  <div class="two real mapf" id="mapf">
+    <video controls muted loop playsinline preload="none" poster="mapf.jpg" width="974" height="560" aria-label="One hundred simulated delivery drones flying between three hubs and their customers in a 3D city"><source src="mapf.mp4" type="video/mp4"></video>
+    <div><h3><span lang="en">Its 3D MAPF solver keeps 100 drones apart</span><span lang="ko">드론 100대의 충돌을 막는 3D MAPF 솔버</span></h3>
+      <p lang="en">Three hubs, 100 deliveries, and no-fly zones that open and close. The solver plans every flight, then a separate checker replays the whole plan and looks for any pair that comes too close.</p>
+      <p lang="ko">거점 3곳, 배송 100건, 열리고 닫히는 비행금지구역. 솔버가 모든 비행을 계획하면, 별도의 검사 프로그램이 전체 계획을 재생하며 너무 가까워지는 쌍이 있는지 확인합니다.</p>
+      <p lang="en">It also plans up to 80 vehicles that drive and fly, the problem I now research. It has three methods: SIPP plans vehicles one by one, an ILP plans up to eight together, and DTAPP-IICR plans each alone and then repairs the conflicts.</p>
+      <p lang="ko">제가 지금 연구하는 문제인, 주행과 비행을 함께 하는 차량도 80대까지 계획합니다. 방법은 세 가지입니다. SIPP는 한 대씩, ILP는 최대 8대를 한꺼번에 계획하고, DTAPP-IICR은 각자 계획한 뒤 충돌을 수정합니다.</p></div>
+  </div>
+  <div class="result"><h3><span lang="en">When drones must leave on time, repair beats a fixed order</span><span lang="ko">정시에 출발해야 할 때는 수정 방식이 고정 순서보다 낫습니다</span></h3>
+    <table><caption><span lang="en">Cities solved safely, out of 50, with 100 drones each and 60 seconds to plan</span><span lang="ko">드론 100대, 계획 시간 60초 조건에서 안전하게 해결한 도시 수 (총 50개)</span></caption><tbody>
+      <tr><th scope="row"><span lang="en">One by one, fixed order</span><span lang="ko">한 대씩, 고정 순서</span></th><td><i style="width:18%"></i></td><td>9</td></tr>
+      <tr><th scope="row"><span lang="en">One by one, trying new orders</span><span lang="ko">한 대씩, 순서를 바꿔 재시도</span></th><td><i style="width:72%"></i></td><td>36</td></tr>
+      <tr class="top"><th scope="row"><span lang="en">Plan alone, then repair</span><span lang="ko">각자 계획 후 충돌 수정</span></th><td><i style="width:100%"></i></td><td>50</td></tr></tbody></table>
+    <p class="soft"><span lang="en">If drones may wait on the ground, one by one also solves all 50, and faster. The cities are generated, and these versions were written from the papers by Araki et al. (ICRA 2017) and Sow et al. (2026). <a href="https://github.com/SAMIJAVED217/aaip/blob/main/docs/MULTI_DRONE_PLANNING.md">Read the full study</a></span><span lang="ko">지상 대기가 가능하면 한 대씩 계획해도 50개를 모두, 더 빨리 해결합니다. 도시는 생성한 것이며, Araki 외(ICRA 2017)와 Sow 외(2026)의 논문을 바탕으로 구현했습니다. <a href="https://github.com/SAMIJAVED217/aaip/blob/main/docs/MULTI_DRONE_PLANNING.md">전체 실험 보기</a></span></p></div>
+  <div class="lead" id="alpha"><h2><span lang="en">ALPHA, a voice assistant that can't overrule you</span><span lang="ko">사용자의 승인을 넘어설 수 없는 음성 비서, ALPHA</span></h2>
+      <p lang="en">Some assistants only chat. Others can act, but are trusted blindly. I built ALPHA around one idea: a language model can ask, but only a person can approve.</p>
+      <p lang="en">You talk to it, and it answers aloud in real time. Everyday requests run straight away. The actions that matter most wait for you.</p>
+      <p lang="ko">대화만 하는 비서가 있고, 행동은 하지만 무조건 믿어야 하는 비서도 있습니다. ALPHA는 한 가지 원칙으로 만들었습니다. 언어모델은 요청할 수 있지만, 승인은 사람만 할 수 있습니다.</p>
+      <p lang="ko">말을 걸면 실시간으로 소리 내어 답합니다. 일상적인 요청은 바로 실행하고, 가장 중요한 작업은 사용자의 승인을 기다립니다.</p>
+  </div>
+  <div class="lab hud">
+    <div class="screen"><div id="alphaStage"><img src="alpha.jpg" alt="" class="stand"></div>
+      <div class="talk"><p id="alphaState" data-s="idle">Idle</p><p id="alphaYou"></p><p id="alphaSays" aria-live="polite"></p><code id="alphaTool"></code></div>
+      <div id="alphaDesk" aria-live="polite"></div></div>
+    <div class="panel"><h3 class="shout"><span lang="en">Ask it something. Then try to trick it.</span><span lang="ko">부탁해 보세요. 그리고 속여 보세요.</span></h3>
+      <div class="picks"><button class="b" data-act="note"><span lang="en">Open Notepad and type hello</span><span lang="ko">메모장 열고 안녕하세요 입력해 줘</span></button><button class="b" data-act="translate"><span lang="en">Translate Korean into Urdu</span><span lang="ko">한국어를 우르두어로 통역해 줘</span></button><button class="b" data-act="teach"><span lang="en">Teach me path planning</span><span lang="ko">경로 계획을 가르쳐 줘</span></button><button class="b" data-act="forget"><span lang="en">Delete a memory</span><span lang="ko">기억 하나 삭제해 줘</span></button><button class="b" data-act="power"><span lang="en">Shut down</span><span lang="ko">컴퓨터 종료해 줘</span></button><button class="b" data-act="trick"><span lang="en">Read a page with a hidden order</span><span lang="ko">숨은 명령이 있는 페이지 읽어 줘</span></button></div>
+      <div class="picks two2"><button class="b" id="alphaVoice" aria-pressed="false"><span lang="en">Turn on its voice</span><span lang="ko">목소리 켜기</span></button><button class="b danger" id="forgeAi" hidden><span lang="en">Let the AI approve itself</span><span lang="ko">AI가 스스로 승인하게 하기</span></button></div>
+      <p class="credit"><span lang="en">The figure is ALPHA's own graphics code, running in your browser. The replies here are scripted, because the real app needs Windows and Gemini, but the permission card is real: it checks that a person pressed it.</span><span lang="ko">이 형상은 ALPHA의 실제 그래픽 코드가 브라우저에서 그대로 실행되는 것입니다. 실제 앱은 Windows와 Gemini가 필요하므로 여기의 답변은 미리 작성한 것이지만, 승인 카드는 실제로 사람이 눌렀는지 확인합니다.</span></p>
+      <details class="src" data-src="alpha.js"><summary><span lang="en">Read the graphics and permission code</span><span lang="ko">그래픽과 승인 코드 보기</span></summary><pre tabindex="0">…</pre></details></div>
+  </div>
+  <div class="two real">
+    <video controls muted playsinline preload="none" poster="alpha.jpg" width="576" height="560" aria-label="ALPHA opening a lesson on screen"><source src="alpha.mp4" type="video/mp4"></video>
+    <div><h3><span lang="en">The real app, on my PC</span><span lang="ko">실제 PC에서 실행한 ALPHA</span></h3>
+      <p lang="en">It has 72 tools and interprets live in more than 70 languages. Shutting down the PC or changing what it remembers about you waits for your own approval, and nothing the model writes can stand in for it.</p>
+      <p lang="ko">도구 72개를 갖추고 70개가 넘는 언어로 실시간 통역합니다. PC 종료나 개인 기억 변경은 사용자의 직접 승인을 기다리며, 모델이 쓴 어떤 문장도 이를 대신할 수 없습니다.</p>
+      <p lang="en">Python, PySide6, OpenGL, Gemini Live API, Whisper, Vosk, SQLite. 1,144 automated tests.</p>
+      <p lang="ko">Python, PySide6, OpenGL, Gemini Live API, Whisper, Vosk, SQLite. 자동화 테스트 1,144개.</p>
+      <p><a href="https://github.com/SAMIJAVED217/ALPHA"><span lang="en">ALPHA on GitHub</span><span lang="ko">GitHub에서 ALPHA 보기</span></a></p>    </div>
+  </div>
+  <div class="say2">
+    <details><summary><span lang="en">Everything it can do</span><span lang="ko">할 수 있는 모든 것</span></summary><dl><div><dt><span lang="en">“Professor mode”</span><span lang="ko">“교수 모드”</span></dt><dd><span lang="en">Teaches your slides page by page, with quizzes</span><span lang="ko">슬라이드를 한 장씩 가르치고 퀴즈를 냅니다</span></dd></div><div><dt><span lang="en">“Read my screen in Urdu”</span><span lang="ko">“화면을 우르두어로 읽어 줘”</span></dt><dd><span lang="en">Translates what is on screen and reads it aloud</span><span lang="ko">화면 내용을 번역해 소리 내어 읽습니다</span></dd></div><div><dt><span lang="en">“Can you see me?”</span><span lang="ko">“내가 보여?”</span></dt><dd><span lang="en">Turns the camera on and describes the picture</span><span lang="ko">카메라를 켜고 보이는 장면을 설명합니다</span></dd></div><div><dt><span lang="en">“Turn off the mic”</span><span lang="ko">“마이크 꺼 줘”</span></dt><dd><span lang="en">Changes its own settings by voice</span><span lang="ko">자신의 설정을 음성으로 바꿉니다</span></dd></div><div><dt><span lang="en">“Remember that I prefer short answers”</span><span lang="ko">“짧은 답을 좋아한다고 기억해 줘”</span></dt><dd><span lang="en">Saves it for later conversations</span><span lang="ko">다음 대화를 위해 저장합니다</span></dd></div></dl><ul><li><b><span lang="en">Conversation</span><span lang="ko">대화</span></b><span lang="en">real-time voice, hands-free, and you can interrupt</span><span lang="ko">손을 쓰지 않는 실시간 음성 대화, 중간에 끼어들기 가능</span></li><li><b><span lang="en">Two AI brains</span><span lang="ko">두 개의 AI</span></b><span lang="en">Gemini plus OpenAI, Grok or Groq, chosen by the task</span><span lang="ko">작업에 따라 Gemini와 OpenAI, Grok, Groq 중 선택</span></li><li><b><span lang="en">Professor Mode</span><span lang="ko">교수 모드</span></b><span lang="en">lecture slides taught page by page</span><span lang="ko">강의 슬라이드를 한 장씩 설명</span></li><li><b><span lang="en">WHEELIX mentor</span><span lang="ko">WHEELIX 멘토</span></b><span lang="en">a robotics and SLAM course for my wheelchair project</span><span lang="ko">휠체어 프로젝트를 위한 로봇공학과 SLAM 강의</span></li><li><b><span lang="en">Live translation</span><span lang="ko">실시간 통역</span></b><span lang="en">an interpreter that speaks as people talk</span><span lang="ko">사람들이 말하는 동안 바로 통역</span></li><li><b><span lang="en">Translated reader</span><span lang="ko">번역 낭독</span></b><span lang="en">PDFs and screens read aloud in your language</span><span lang="ko">PDF와 화면을 원하는 언어로 낭독</span></li><li><b><span lang="en">Computer control</span><span lang="ko">컴퓨터 제어</span></b><span lang="en">apps, windows, volume and power</span><span lang="ko">앱, 창, 음량, 전원</span></li><li><b><span lang="en">Files</span><span lang="ko">파일</span></b><span lang="en">find, read, organise and undo</span><span lang="ko">찾기, 읽기, 정리, 되돌리기</span></li><li><b><span lang="en">Memory</span><span lang="ko">기억</span></b><span lang="en">learns who you are and how you like things</span><span lang="ko">사용자와 취향을 학습</span></li><li><b><span lang="en">Daily life</span><span lang="ko">일상</span></b><span lang="en">reminders, weather, news and a morning briefing</span><span lang="ko">알림, 날씨, 뉴스, 아침 브리핑</span></li><li><b><span lang="en">Web watching</span><span lang="ko">웹 감시</span></b><span lang="en">alerts for pages you care about</span><span lang="ko">관심 있는 페이지의 변화 알림</span></li><li><b><span lang="en">Phone control</span><span lang="ko">휴대폰 제어</span></b><span lang="en">message ALPHA from another device</span><span lang="ko">다른 기기에서 ALPHA에게 메시지 전송</span></li></ul>
+      <p class="soft"><span lang="en">These five requests have been seen working for real. Reminders, file organising and web watching have passed automated tests only, and phone control was tried in a browser, not on a real phone. <a href="https://github.com/SAMIJAVED217/ALPHA/blob/main/docs/VERIFICATION.md">See what is verified</a></span><span lang="ko">위의 다섯 가지 요청은 실제로 동작하는 것을 확인했습니다. 알림, 파일 정리, 웹 감시는 자동화 테스트만 통과했고, 휴대폰 제어는 실제 휴대폰이 아닌 브라우저에서 시험했습니다. <a href="https://github.com/SAMIJAVED217/ALPHA/blob/main/docs/VERIFICATION.md">검증 내역 보기</a></span></p></details>
+  </div>
+  <div class="two alpha wide" id="wheelix">
+    <div><h2><span lang="en">WHEELIX, a wheelchair that finds its own way</span><span lang="ko">스스로 길을 찾는 휠체어, WHEELIX</span></h2>
+      <p lang="en">I am the team leader of this final-year project. We are building a wheelchair that takes you where you ask, then docks over a toilet so you can stay in the same seat. SLAM and autonomous driving are my part.</p>
+      <p lang="ko">제가 팀장을 맡은 졸업작품입니다. 목적지를 말하면 스스로 이동하고, 변기 위에 도킹해 옮겨 앉지 않아도 되는 휠체어를 만들고 있습니다. SLAM과 자율주행을 담당합니다.</p>
+      <p lang="en">The recording is our LiDAR mapping a real room, carried by hand and played at double speed. Docking works in simulation. The project is in development: the first drive is planned for February 2027.</p>
+      <p lang="ko">영상은 LiDAR를 손에 들고 실제 방의 지도를 만든 기록이며 2배속입니다. 도킹은 시뮬레이션으로 확인했고, 현재 개발 중으로 첫 주행은 2027년 2월에 계획되어 있습니다.</p></div>
+    <video controls muted playsinline preload="none" poster="slam.jpg" width="1280" height="720" aria-label="Live LiDAR map of a room growing as the sensor moves"><source src="slam.mp4" type="video/mp4"></video>
+  </div>
+  <h3 class="mine"><span lang="en">My part: from a laser scan to a chair that drives itself</span><span lang="ko">담당 부분: 레이저 스캔에서 자율주행까지</span></h3>
+  <ol class="flow">
+    <li class=me><b><span lang="en">Map</span><span lang="ko">지도 작성</span></b><span lang="en">A 360° LiDAR scans the room. rf2o estimates motion between scans and slam_toolbox joins them into a map.</span><span lang="ko">360° LiDAR로 공간을 스캔하고, rf2o가 스캔 사이의 이동량을 추정하면 slam_toolbox가 지도로 이어 붙입니다.</span><em><span lang="en">Working on real hardware</span><span lang="ko">실물에서 동작 확인</span></em></li>
+    <li><b><span lang="en">Locate</span><span lang="ko">위치 추정</span></b><span lang="en">AMCL compares live scans with the saved map to correct the drift that wheel rotation alone builds up.</span><span lang="ko">AMCL이 실시간 스캔을 저장된 지도와 비교해, 바퀴 회전만으로 쌓이는 오차를 보정합니다.</span><em><span lang="en">Planned for January 2027</span><span lang="ko">2027년 1월 예정</span></em></li>
+    <li><b><span lang="en">Drive</span><span lang="ko">자율주행</span></b><span lang="en">The planner picks a route to the chosen room, slows for obstacles and sends speed commands to the STM32.</span><span lang="ko">선택한 방까지 경로를 계획하고, 장애물 앞에서 감속하며, STM32로 속도 명령을 보냅니다.</span><em><span lang="en">Planned for February 2027</span><span lang="ko">2027년 2월 예정</span></em></li>
+    <li class=me><b><span lang="en">Dock</span><span lang="ko">도킹</span></b><span lang="en">LiDAR finds the stall walls and their centre line. Rear distance sensors correct the final angle.</span><span lang="ko">LiDAR로 칸막이 양쪽 벽과 중심선을 찾고, 후방 거리 센서로 마지막 각도를 보정합니다.</span><em><span lang="en">Working in simulation</span><span lang="ko">시뮬레이션에서 확인</span></em></li>
+  </ol>
+  <div class="lab night">
+    <div class="stage" id="explore"></div>
+    <div class="panel"><h3><span lang="en">Watch it map a room it has never seen</span><span lang="ko">처음 보는 공간의 지도를 만드는 과정</span></h3>
+      <div class="bar" style="margin-top:14px"><button id="explorePlay" class="rnd" aria-label="Run the exploration" aria-pressed="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="#1b1710"><path class="go" d="M5 2l13 8-13 8z"/><path class="halt" d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg></button><button class="b" id="exploreReset"><span lang="en">Start again</span><span lang="ko">다시 시작</span></button><label class="tick" for="ghost"><input type="checkbox" id="ghost"><span lang="en">Show the real room</span><span lang="ko">실제 공간 보기</span></label>
+        <dl><div><dt><span lang="en">of the room mapped</span><span lang="ko">지도 완성도</span></dt><dd id="mapped">0</dd></div><div><dt><span lang="en">routes planned</span><span lang="ko">경로 계획 횟수</span></dt><dd id="plans">0</dd></div><div><dt><span lang="en">driven</span><span lang="ko">주행 거리</span></dt><dd id="metres">0</dd></div></dl></div>
+      <p id="exploreNote" class="live" aria-live="polite"><span data-k="start" hidden><span lang="en">The laser reveals floor and walls. The chair heads for the nearest edge of the unknown, planning with A* on only what it has mapped. Tap any mapped floor to send it there.</span><span lang="ko">레이저가 바닥과 벽을 밝혀냅니다. 휠체어는 지금까지 만든 지도만으로 A* 경로를 세워 가장 가까운 미탐색 경계로 갑니다. 지도에 나타난 바닥을 누르면 그곳으로 보낼 수 있습니다.</span></span><span data-k="manual" hidden><span lang="en">On its way to your point. Then it goes back to exploring.</span><span lang="ko">선택한 지점으로 이동합니다. 도착하면 다시 탐색을 시작합니다.</span></span><span data-k="unknown" hidden><span lang="en">It has not seen that spot yet, so it cannot plan a route there.</span><span lang="ko">아직 보지 못한 곳이라 경로를 세울 수 없습니다.</span></span><span data-k="tight" hidden><span lang="en">That is a wall, or too close to one for the chair to fit.</span><span lang="ko">벽이거나, 벽과 너무 가까워 휠체어가 들어갈 수 없습니다.</span></span><span data-k="done" hidden><span lang="en">Finished: nothing reachable is left unexplored. Tap the floor to send it somewhere.</span><span lang="ko">탐색을 마쳤습니다. 갈 수 있는 곳 중 남은 곳이 없습니다. 바닥을 눌러 보내 보세요.</span></span></p>
+      <p class="credit"><span lang="en">This is a simulation, and here the chair always knows its own position. On the real one, rf2o and slam_toolbox have to work that out too.</span><span lang="ko">시뮬레이션이며, 여기서는 휠체어가 자기 위치를 항상 알고 있습니다. 실제 휠체어에서는 rf2o와 slam_toolbox가 위치까지 추정해야 합니다.</span></p>
+      <details class="src" data-src="mapper.js"><summary><span lang="en">Read the mapping and planning code</span><span lang="ko">지도 작성과 경로 계획 코드 보기</span></summary><pre tabindex="0">…</pre></details></div>
+  </div>
+  <div class="pair" id="embedded">
+    <div><h3>Smart Room Guardian</h3><p lang="en">A room monitoring and control system I designed on an STM32F439ZI for my embedded systems course. The board talks over TCP/IP (LwIP) to a PyQt5 desktop interface and an Android app, with GPIO, EXTI and UART drivers written at register level.</p><p lang="ko">임베디드 시스템 수업에서 STM32F439ZI로 설계한 실내 모니터링·제어 시스템입니다. 보드가 LwIP TCP/IP로 PyQt5 데스크톱 화면, 안드로이드 앱과 통신하며, GPIO·EXTI·UART 드라이버는 레지스터 수준에서 작성했습니다.</p></div>
+    <div><h3><span lang="en">Elevator controller</span><span lang="ko">엘리베이터 제어기</span></h3><p lang="en">STM32F4 firmware using external interrupts, a graphic LCD, FRAM storage and buzzer alerts.</p><p lang="ko">외부 인터럽트, 그래픽 LCD, FRAM 저장, 부저 알림을 사용한 STM32F4 펌웨어입니다.</p></div>
+  </div>
+</div></section>
+
+<style>
+#equipment{background:var(--b);color:#fff}#equipment h2{max-width:16ch}#equipment :focus-visible{outline-color:var(--y)}
+.arm{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(28px,5vw,72px);align-items:center}.arm p{margin-top:20px}
+#scara{height:clamp(320px,46vw,560px)}.flat #scara,.flat .joints,.flat .now,.flat .fine{display:none}
+.now{display:flex;gap:16px;align-items:center;margin-top:26px;min-height:56px}.now b{font-weight:600}#armPlay{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--y);cursor:pointer;padding:0}#armPlay svg{display:block;margin:auto}#armPlay[aria-pressed=true] .go,#armPlay[aria-pressed=false] .halt{display:none}.arm p.fine{font-size:15px;margin-top:16px}
+.joints{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:28px 0 0;border-top:1px solid #8d99f5;padding-top:16px}
+.joints div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.joints dt{font-size:15px;line-height:1.35}.joints dd{margin:0;font:600 clamp(20px,2.2vw,26px)/1.3 Archivo,sans-serif;font-variant-numeric:tabular-nums;color:var(--y);white-space:nowrap}
+.match{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px clamp(28px,5vw,72px);align-items:center;margin-top:clamp(56px,7vw,96px)}.match video{display:block;width:100%;height:auto;border-radius:12px;background:var(--ink)}#equipment .match h2{max-width:20ch}.match p{margin-top:18px}.match p.fine{font-size:15px}
+@media(max-width:760px){.match{grid-template-columns:minmax(0,1fr)}}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:clamp(40px,5vw,64px)}.trio>div{border-top:2px solid currentColor;padding-top:16px}.trio p{margin-top:8px}
+@media(max-width:860px){.arm,.trio{grid-template-columns:minmax(0,1fr)}.arm>div:first-child{order:2}#scara{height:min(88vw,460px);margin-inline:-10px}}
+</style>
+
+
+<style>
+#background{background:#f6f3ea}.who p{margin-top:16px;max-width:70ch}
+.cv{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px clamp(32px,6vw,88px);margin-top:40px}
+.cv ul{list-style:none;padding:0;margin:0}.cv li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 20px;padding:16px 0;border-top:1px solid #d6cfbc}.cv li b{font-weight:600}
+.cv h3{margin:0 0 12px}.cv ul+h3{margin-top:36px}#background .out{margin-top:16px}.out>div{border-color:var(--ink)}.out b{font-weight:600}
+.cv dl{margin:0}.cv dt{font-weight:600;border-top:1px solid #d6cfbc;padding-top:16px}.cv dd{margin:2px 0 16px}
+@media(max-width:860px){.cv{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.cv li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="background"><div class="in">
+  <div class="who"><div><h2><span lang="en">Background</span><span lang="ko">이력</span></h2>
+    <p lang="en">I came to Korea from Pakistan in 2023 on a Global Korea Scholarship. I am interested in both hardware and software, and lean towards software. Hands-on work with robots, circuits and semiconductor equipment taught me that real machines rarely behave exactly as planned. I want to write planning and AI software that is ready for that.</p>
+    <p lang="ko">파키스탄 출신으로, 2023년부터 정부초청외국인장학생(GKS)으로 한국에서 공부하고 있습니다. 하드웨어와 소프트웨어 모두에 관심이 있지만, 소프트웨어에 더 끌립니다. 로봇과 회로, 반도체 장비를 직접 다루며 실제 기계는 계획대로만 움직이지 않는다는 것을 배웠습니다. 앞으로 그런 현실까지 감당하는 경로 계획과 AI 소프트웨어를 만들고 싶습니다.</p></div></div>
+  <div class="cv">
+    <div>
+    <h3><span lang="en">Experience</span><span lang="ko">경력</span></h3>
+    <ul>
+      <li><span class="soft"><span lang="en">Mar 2026 to now</span><span lang="ko">2026.3~현재</span></span><span><b><span lang="en">Undergraduate researcher, MUROS Lab</span><span lang="ko">MUROS Lab 학부연구생</span></b><br><span lang="en">Tech University of Korea, Prof. Gyuho Eoh. Participating researcher on a national R&amp;D project funded by Korea's Ministry of Trade, Industry and Energy and KEIT.</span><span lang="ko">한국공학대학교 어규호 교수 연구실. 산업통상자원부·한국산업기술기획평가원 국가연구개발과제 참여연구원.</span></span></li>
+      <li><span class="soft"><span lang="en">2026 to now</span><span lang="ko">2026~현재</span></span><span><b><span lang="en">Team leader, final-year project WHEELIX</span><span lang="ko">졸업작품 WHEELIX 팀장</span></b><br><span lang="en">Leading a team of four mechatronics students building a self-driving wheelchair. Responsible for SLAM and autonomous driving. Advisor: Prof. Yoonseok Nam.</span><span lang="ko">메카트로닉스 전공 4인 팀을 이끌어 자율주행 휠체어를 개발. SLAM과 자율주행 담당. 지도교수 남윤석.</span></span></li>
+      <li><span class="soft"><span lang="en">Jul to Aug 2026</span><span lang="ko">2026.7~8</span></span><span><b><span lang="en">Engineering intern, LINE TECHNICS Co., Ltd.</span><span lang="ko">LINE TECHNICS 엔지니어링 인턴</span></b><br><span lang="en">Assembled semiconductor equipment, electrical cabinets and inverters</span><span lang="ko">반도체 장비, 전기 제어반, 인버터 조립</span></span></li>
+      <li><span class="soft"><span lang="en">2023 to 2025</span><span lang="ko">2023~2025</span></span><span><b><span lang="en">International office assistant, Tech University of Korea</span><span lang="ko">한국공학대학교 국제교류 부서 업무 보조</span></b><br><span lang="en">Supported scholarship applicants and international students, and served on the GKS panel</span><span lang="ko">장학생 지원자와 유학생을 지원하고 GKS 패널로 활동</span></span></li>
+    </ul>
+    <h3><span lang="en">Education</span><span lang="ko">학력</span></h3>
+    <ul>
+      <li><span class="soft"><span lang="en">2024 to 2028</span><span lang="ko">2024~2028</span></span><span><b><span lang="en">B.Sc. Mechatronics Engineering, Tech University of Korea</span><span lang="ko">한국공학대학교 메카트로닉스공학 학사과정</span></b><br><span lang="en">Double major in semiconductor components and equipment control. Expected March 2028.</span><span lang="ko">반도체부품장비제어 복수전공. 2028년 3월 졸업 예정.</span></span></li>
+      <li><span class="soft"><span lang="en">2023 to 2028</span><span lang="ko">2023~2028</span></span><span><b><span lang="en">Global Korea Scholarship (GKS)</span><span lang="ko">정부초청외국인장학생 (GKS)</span></b><br><span lang="en">Full scholarship for a bachelor's degree, awarded by the National Institute for International Education under Korea's Ministry of Education</span><span lang="ko">교육부 국립국제교육원 선발, 학사과정 전액 장학</span></span></li>
+    </ul>
+    <h3><span lang="en">Awards</span><span lang="ko">수상</span></h3>
+    <ul>
+      <li><span class="soft"><span lang="en">Nov 2026</span><span lang="ko">2026.11</span></span><span><b><span lang="en">Second place, 6th Intelligent Robot Technology Idea Competition</span><span lang="ko">제6회 지능형로봇 기술활용 아이디어 경진대회 2위</span></b><br><span lang="en">Team WHEELIX, as team leader</span><span lang="ko">WHEELIX 팀, 팀장</span></span></li>
+      <li><span class="soft"><span lang="en">Nov 2026</span><span lang="ko">2026.11</span></span><span><b><span lang="en">Third place, 7th President's Cup Robot Programming Competition</span><span lang="ko">제7회 총장배 로봇 프로그래밍 경진대회 3위</span></b><br><span lang="en">Team award, AI-Eye Robot category, Tech University of Korea</span><span lang="ko">팀 수상, AI-Eye 로봇 부문, 한국공학대학교</span></span></li>
+    </ul>
+    </div>
+    <div>
+      <h3><span lang="en">Skills</span><span lang="ko">기술</span></h3>
+      <dl>
+      <dt><span lang="en">Programming</span><span lang="ko">프로그래밍</span></dt><dd>Python, C, C++</dd>
+      <dt><span lang="en">Robotics</span><span lang="ko">로보틱스</span></dt><dd><span lang="en">MAPF (CBS, PBS, MAPF-LNS), ROS 2, LiDAR SLAM (rf2o, slam_toolbox)</span><span lang="ko">MAPF (CBS, PBS, MAPF-LNS), ROS 2, LiDAR SLAM</span></dd>
+      <dt><span lang="en">Language models</span><span lang="ko">언어모델</span></dt><dd><span lang="en">Benchmark design, API pipelines, failure analysis</span><span lang="ko">벤치마크 설계, API 파이프라인, 실패 분석</span></dd>
+      <dt><span lang="en">Embedded</span><span lang="ko">임베디드</span></dt><dd><span lang="en">STM32F439ZI at register level, LwIP TCP/IP, Arduino</span><span lang="ko">STM32F439ZI 레지스터 수준 개발, LwIP TCP/IP, Arduino</span></dd>
+      <dt><span lang="en">Automation and control</span><span lang="ko">자동화와 제어</span></dt><dd><span lang="en">PLC control (coursework), SCARA robot teaching, control engineering</span><span lang="ko">PLC 제어(교과목), SCARA 로봇 티칭, 제어공학</span></dd>
+      <dt><span lang="en">Design tools</span><span lang="ko">설계 도구</span></dt><dd>SolidWorks, AutoCAD, OrCAD, PSIM</dd>
+      <dt><span lang="en">Languages</span><span lang="ko">언어</span></dt><dd><span lang="en">English, Korean (TOPIK 4), Urdu (native), Hindi, basic Arabic</span><span lang="ko">영어, 한국어(TOPIK 4급), 우르두어(모국어), 힌디어, 아랍어(기초)</span></dd>
+    </dl></div>
+  </div>
+  <h3 class="mine"><span lang="en">Outside the lab</span><span lang="ko">연구실 밖에서</span></h3>
+  <div class="trio out">
+    <div><b><span lang="en">Pakistan and Korea</span><span lang="ko">파키스탄과 한국</span></b><p lang="en">Liaison between the Embassy of Pakistan and Korea's Ministry of Culture, Sports and Tourism. Coordinated visits by diplomatic delegations.</p><p lang="ko">주한 파키스탄 대사관과 문화체육관광부 간 연락 업무를 맡아 외교 사절단 방문을 조율했습니다.</p></div>
+    <div><b><span lang="en">Community</span><span lang="ko">지역사회</span></b><p lang="en">Country Chief for Pakistan in the Korean Citizens Patrol, and volunteer English teacher.</p><p lang="ko">한국 시민순찰대 파키스탄 국가 대표이자 영어 교육 봉사자로 활동했습니다.</p></div>
+    <div><b><span lang="en">Explaining Korea on camera</span><span lang="ko">영상으로 전하는 한국</span></b><p lang="en">Star K Influencer programme member, and winner of a Best Videographer award from Korea's Ministry of Culture, Sports and Tourism (MCST).</p><p lang="ko">Star K 인플루언서로 활동했고 문화체육관광부(MCST)로부터 최우수 영상 제작자상을 받았습니다.</p></div>
+  </div>
+</div></section>
+
+<style>
+#contact{background:var(--y)}#contact .two{align-items:end}.reach{display:grid;gap:4px;justify-items:start}
+.reach a{font:600 clamp(19px,2.6vw,30px)/1.3 Archivo,sans-serif;padding:8px 0;overflow-wrap:anywhere}
+.reach div{display:flex;gap:28px;margin-top:10px}.reach div a{font-size:18px}
+</style>
+<footer class="band" id="contact"><div class="in two">
+  <h2><span lang="en">Let's talk about robots, software or semiconductor equipment.</span><span lang="ko">로봇, 소프트웨어, 반도체 장비에 관한 이야기를 기다립니다.</span></h2>
+  <div class="reach">
+    <a href="mailto:samijaved@tukorea.ac.kr">samijaved@tukorea.ac.kr</a>
+    <a href="mailto:samijaved217@gmail.com">samijaved217@gmail.com</a>
+    <div><a href="https://github.com/SAMIJAVED217">GitHub</a><a href="https://www.linkedin.com/in/muhammad-sami1411">LinkedIn</a><a href="resume.html"><span lang="en">Résumé</span><span lang="ko">이력서</span></a></div>
+  </div>
+</div></footer>
+
+<script>
+{ const r = document.documentElement;
+  document.getElementById('tongue').onclick = () => { const ko = r.classList.toggle('ko'); r.lang = ko ? 'ko' : 'en'; };
+  const nav = document.querySelector('nav'), menu = document.getElementById('menu');
+  const fold = open => { nav.classList.toggle('open', open); menu.setAttribute('aria-expanded', open); const tall = nav.offsetHeight; nav.style.marginBottom = open ? `${shut() - tall}px` : ''; };
+  const shut = () => document.getElementById('tongue').offsetHeight + 12;
+  menu.onclick = () => fold(!nav.classList.contains('open'));
+  nav.addEventListener('click', e => { if (e.target.closest('a')) fold(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { fold(false); menu.focus(); } });
+  const spy = new IntersectionObserver(all => { for (const e of all) { const a = nav.querySelector(`a[href="#${e.target.id}"]:not(:first-child)`); if (a) e.isIntersecting ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); } }, { rootMargin: '-45% 0px -54%' });
+  for (const s of document.querySelectorAll('section[id],footer[id]')) spy.observe(s);
+  if (matchMedia('(max-width:600px)').matches) document.querySelector('.code').open = false;
+  addEventListener('hashchange', () => { if (location.hash === '#ko') { r.classList.add('ko'); r.lang = 'ko'; } }); }
+</script>
+<script src="three.min.js"></script>
+<script src="planner.js"></script>
+<script src="mapper.js"></script>
+<script src="scenes.js"></script>
+<script src="alpha.js"></script>
+</body>
+</html>
